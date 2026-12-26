@@ -1,0 +1,1 @@
+Download Meridian.apk from the Releases page. It is an Android install file, not a zip.
